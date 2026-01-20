@@ -1,11 +1,11 @@
 [tool.poetry]
-name = "rotas-med"
+name = "rotas_med"
 version = "1.0.0"
 description = "Sistema de otimização de rotas para distribuição de medicamentos e insumos médicos utilizando algoritmos genéticos e LLMs"
 authors = ["Quézia Jesuino <queziajesuino@gmail.com>"]
 license = "MIT"
 readme = "README.md"
-packages = [{include = "rotas-med", from = "src"}]
+packages = [{include = "rotas_med", from = "src"}]
 
 [tool.poetry.dependencies]
 python = "^3.9"

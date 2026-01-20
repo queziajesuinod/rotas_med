@@ -133,7 +133,7 @@ from rotas_med import RouteOptimizer, Location
 
 # 1. Defina seus pontos de entrega
 centro = Location(
-    name="Meu Centro de Distribuição",
+    name="Jesuino Centro de Distribuição",
     latitude=-23.5505,
     longitude=-46.6361
 )
@@ -212,7 +212,7 @@ OPENAI_API_KEY=sk-proj-xxxxxxxxxxxxx
 ### 3. Instale as Dependências
 
 ```bash
-pip install openai python-dotenv
+pip install -r requirements.txt
 ```
 
 ---
